@@ -8,7 +8,7 @@
 
  </details>
 </details>
-</details>
+
 
 <details>
 <summary>Code Projects</summary>
@@ -20,7 +20,7 @@
 
  </details>
 </details>
-</details>
+
 
 
 
