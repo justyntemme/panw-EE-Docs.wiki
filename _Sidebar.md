@@ -1,8 +1,9 @@
 <details>
 <summary>Notes</summary>
 
-[AWS](https://github.com/justyntemme/panw-EE-Docs/wiki/Documentation-&-Notes#aws)
+* [AWS](https://github.com/justyntemme/panw-EE-Docs/wiki/Documentation-&-Notes#aws)
 
+* [Azure](https://github.com/justyntemme/panw-EE-Docs/wiki/Documentation-&-Notes#azure)
 
 
  <details>
