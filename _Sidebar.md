@@ -2,6 +2,7 @@
 <summary>Notes</summary>
 <details>
 <summary>AWS</summary>
+
 * [AWS](https://github.com/justyntemme/panw-EE-Docs/wiki/Documentation-&-Notes#aws)
 </details>
 </details>
