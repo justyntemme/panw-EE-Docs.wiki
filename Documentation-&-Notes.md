@@ -8,3 +8,6 @@
     ```
     
 - Generate kubeconfig
+    ```bash
+    eksctl utils update-kubeconfig --name your-cluster-name --region your-region
+    ```
