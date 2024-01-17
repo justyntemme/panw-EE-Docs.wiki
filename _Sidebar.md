@@ -22,13 +22,13 @@
  <details>
  <summary>GCP</summary>
 
-* [Delete stale resources](https://github.com/justyntemme/panw-zoom-scripts/tree/main/deleteStaleResources)
+* Links to scripts here
 
  </details>
  <details>
  <summary>Azure</summary>
 
-* [Delete stale resources](https://github.com/justyntemme/panw-zoom-scripts/tree/main/deleteStaleResources)
+* Links to scripts here
 
  </details>
 </details>
