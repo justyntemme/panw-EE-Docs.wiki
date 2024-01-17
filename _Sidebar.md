@@ -19,6 +19,11 @@
 * [Delete stale resources](https://github.com/justyntemme/panw-zoom-scripts/tree/main/deleteStaleResources)
 
  </details>
+ <summary>GCP</summary>
+
+* Add Links to scripts here
+
+ </details>
 </details>
 
 
