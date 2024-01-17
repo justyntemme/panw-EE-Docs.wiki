@@ -16,9 +16,15 @@
  <details>
  <summary>Defender</summary>
 
-* [panw-zoom-scripts](https://github.com/justyntemme/panw-zoom-scripts)
+
 
  </details>
+
+<details>
+<summary>AWS
+</summary>
+* [Delete stale resources](https://github.com/justyntemme/panw-zoom-scripts)
+</details>
 </details>
 
 
