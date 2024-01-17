@@ -11,7 +11,7 @@
     ```bash
     eksctl utils update-kubeconfig --name your-cluster-name --region your-region
     ```
-## Azzure
+## Azure
 ### AWS-cli
 
 - Install
