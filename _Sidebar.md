@@ -16,12 +16,9 @@
  <details>
  <summary>AWS</summary>
 
-
+* [Delete stale resources](https://github.com/justyntemme/panw-zoom-scripts/tree/main/deleteStaleResources)
 
  </details>
-
-* [Delete stale resources](https://github.com/justyntemme/panw-zoom-scripts)
-</details>
 </details>
 
 
