@@ -11,3 +11,16 @@
     ```bash
     eksctl utils update-kubeconfig --name your-cluster-name --region your-region
     ```
+## Azzure
+### AWS-cli
+
+- Install
+    
+    ```bash
+    brew update && brew install azure-cli
+    ```
+    
+- Login
+    ```bash
+    az login
+    ```
