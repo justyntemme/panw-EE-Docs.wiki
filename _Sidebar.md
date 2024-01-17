@@ -14,7 +14,7 @@
 <summary>Code Projects</summary>
 
  <details>
- <summary>Zoom</summary>
+ <summary>Defender</summary>
 
 * [panw-zoom-scripts](https://github.com/justyntemme/panw-zoom-scripts)
 
