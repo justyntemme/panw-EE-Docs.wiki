@@ -19,15 +19,20 @@
 * [Delete stale resources](https://github.com/justyntemme/panw-zoom-scripts/tree/main/deleteStaleResources)
 
  </details>
-</details>
-
+ <details>
  <summary>GCP</summary>
-<details>
 
-* Add Links to scripts here
+* [Delete stale resources](https://github.com/justyntemme/panw-zoom-scripts/tree/main/deleteStaleResources)
+
+ </details>
+ <details>
+ <summary>Azure</summary>
+
+* [Delete stale resources](https://github.com/justyntemme/panw-zoom-scripts/tree/main/deleteStaleResources)
 
  </details>
 </details>
+
 
 
 
